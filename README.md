@@ -20,6 +20,22 @@ authentication, balance handling and transaction features.
   <li>Fully modular folder structure</li>
   <li>Beginner friendly and easy to understand</li>
 </ul>
+<h2>📦 Dependencies</h2>
+
+<ul>
+  <li><b>Python 3.x</b></li>
+  <li><b>pyfiglet</b> – for ASCII art and UI headers</li>
+</ul>
+
+<h3>Install Dependency</h3>
+
+<pre>
+pip install pyfiglet
+</pre>
+
+<p>
+All other modules used in this project are built-in Python libraries or custom project files.
+</p>
 
 <hr>
 
